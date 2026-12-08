@@ -77,7 +77,6 @@ rows = ''.join(
 BODY = f"""<section class="city-hero">
   <h1>Wylie&#39;s Free Brushing Guide</h1>
   <p class="city-sub">The right brush, the right method, and the right schedule for a tangle-free dog.</p>
-  <div class="city-cta"><a href="{BOOK}" class="btn-book cta-book" target="_blank" rel="noopener">Book online</a><a href="tel:6266214646" class="cta-call">Text or call (626) 621-4646</a></div>
 </section>
 <article class="article">
   <div class="bg-intro">
