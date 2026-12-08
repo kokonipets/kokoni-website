@@ -567,4 +567,25 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.kokonipets.com/zh-cn/shaving-double-coated-dogs" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kokonipets.com/shaving-double-coated-dogs" />
   </url>
+  <url>
+    <loc>https://www.kokonipets.com/brushing-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kokonipets.com/brushing-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.kokonipets.com/zh-tw/brushing-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.kokonipets.com/zh-cn/brushing-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kokonipets.com/brushing-guide" />
+  </url>
+  <url>
+    <loc>https://www.kokonipets.com/zh-tw/brushing-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kokonipets.com/brushing-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.kokonipets.com/zh-tw/brushing-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.kokonipets.com/zh-cn/brushing-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kokonipets.com/brushing-guide" />
+  </url>
+  <url>
+    <loc>https://www.kokonipets.com/zh-cn/brushing-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kokonipets.com/brushing-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.kokonipets.com/zh-tw/brushing-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.kokonipets.com/zh-cn/brushing-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kokonipets.com/brushing-guide" />
+  </url>
 </urlset>
