@@ -119,7 +119,7 @@ BODY = ('<section class="city-hero">\n  '
       '如果毛結緊貼皮膚、範圍很大，或狗狗一碰就叫，請帶來給我們處理。有時候剪短重新開始是對狗狗最溫柔的選擇，毛會再長回來的。') + '\n  '
   + '<div class="bg-visit">'
   + T('div', 'g_t', '📍 Come see me at KOKONI Pet Salon in San Gabriel, Los Angeles', '📍 歡迎來洛杉磯聖蓋博的 KOKONI 寵物沙龍找我', ' class="t"')
-  + T('a', 'g_b', 'Book online', '線上預約', ' class="btn" href="%s" target="_blank" rel="noopener"' % BOOK)
+  + T('a', 'g_b', 'Book online', '線上預約', ' class="btn btn-book" href="%s" target="_blank" rel="noopener"' % BOOK)
   + T('p', 'g_f', 'Follow %s for more grooming tips.' % IG, '追蹤 %s 看更多美容小技巧。' % IG)
   + '</div>\n</article>\n\n')
 
